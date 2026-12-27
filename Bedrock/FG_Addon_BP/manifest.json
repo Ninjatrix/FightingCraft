@@ -1,0 +1,56 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "FightingCraft Behavior Pack",
+    "description": "FightingCraft — PoC 0.3.6: avanço de 2 blocos e lançamento vertical calibrado.",
+    "uuid": "172956cf-c64d-4605-ba5d-b68e4fcf9146",
+    "version": [
+      0,
+      3,
+      6
+    ],
+    "min_engine_version": [
+      1,
+      27,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "FightingCraft data module",
+      "type": "data",
+      "uuid": "34a01921-0814-4140-ba35-76be6f8d0e27",
+      "version": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "description": "FightingCraft JavaScript module",
+      "language": "javascript",
+      "type": "script",
+      "uuid": "fa744b4a-3e9d-43fe-9965-26c845455419",
+      "version": [
+        0,
+        3,
+        6
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.12.0"
+    },
+    {
+      "uuid": "47986417-3b4c-4aa3-9a56-dea5f5248361",
+      "version": [
+        0,
+        3,
+        6
+      ]
+    }
+  ]
+}

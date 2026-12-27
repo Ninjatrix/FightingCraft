@@ -1,0 +1,22 @@
+JS syntax: PASS — FG_Addon_BP/scripts/combat_state.js
+JS syntax: PASS — FG_Addon_BP/scripts/combat_test.js
+JS syntax: PASS — FG_Addon_BP/scripts/combat_test_logic.js
+JS syntax: PASS — FG_Addon_BP/scripts/input_buffer.js
+JS syntax: PASS — FG_Addon_BP/scripts/main.js
+JS syntax: PASS — FG_Addon_BP/scripts/sweep_geometry.js
+JSON: PASS — FG_Addon_BP/items/exit_stance.json
+JSON: PASS — FG_Addon_BP/items/switch_target.json
+JSON: PASS — FG_Addon_BP/items/test_arrow_shot.json
+JSON: PASS — FG_Addon_BP/items/test_dash_slash.json
+JSON: PASS — FG_Addon_BP/items/test_guard.json
+JSON: PASS — FG_Addon_BP/items/test_quick_slash.json
+JSON: PASS — FG_Addon_BP/items/test_rising_slash.json
+JSON: PASS — FG_Addon_BP/items/warrior_style.json
+JSON: PASS — FG_Addon_BP/items/warrior_weapon.json
+JSON: PASS — FG_Addon_BP/manifest.json
+JSON: PASS — FG_Addon_RP/manifest.json
+JSON: PASS — FG_Addon_RP/textures/item_texture.json
+JSON total: 12
+Configuration: PASS — both sweep reaches are 2.0; rising sweep maxVertical is 2.0; target launch impulse is 0.55.
+Node tests: 29/29 passed.
+Manifest versions/dependency: PASS — Behavior Pack and Resource Pack 0.3.5.

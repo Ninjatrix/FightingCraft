@@ -1,0 +1,25 @@
+JS syntax: PASS — FG_Addon_BP/scripts/combat_state.js
+JS syntax: PASS — FG_Addon_BP/scripts/combat_test.js
+JS syntax: PASS — FG_Addon_BP/scripts/combat_test_logic.js
+JS syntax: PASS — FG_Addon_BP/scripts/input_buffer.js
+JS syntax: PASS — FG_Addon_BP/scripts/main.js
+JS syntax: PASS — FG_Addon_BP/scripts/sweep_geometry.js
+JSON: PASS — FG_Addon_BP/items/exit_stance.json
+JSON: PASS — FG_Addon_BP/items/switch_target.json
+JSON: PASS — FG_Addon_BP/items/test_arrow_shot.json
+JSON: PASS — FG_Addon_BP/items/test_dash_slash.json
+JSON: PASS — FG_Addon_BP/items/test_guard.json
+JSON: PASS — FG_Addon_BP/items/test_quick_slash.json
+JSON: PASS — FG_Addon_BP/items/test_rising_slash.json
+JSON: PASS — FG_Addon_BP/items/warrior_style.json
+JSON: PASS — FG_Addon_BP/items/warrior_weapon.json
+JSON: PASS — FG_Addon_BP/manifest.json
+JSON: PASS — FG_Addon_RP/manifest.json
+JSON: PASS — FG_Addon_RP/textures/item_texture.json
+JSON total: 12
+Node tests: # tests: 33
+Node failures: # fail 0
+Dash config: 2.0 blocks / 4 ticks = 0.5 blocks per tick — PASS (unit tests).
+Rising target vertical speed: 0.55 normalized to current vertical velocity — PASS (unit tests).
+Guard: any positive damage retains provisional 50 percent reduction; no axe exception — preserved.
+Manifest versions/dependency: PASS — BP/RP 0.3.6; @minecraft/server 2.12.0; linked RP 0.3.6.

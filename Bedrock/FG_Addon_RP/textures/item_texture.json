@@ -1,0 +1,33 @@
+{
+  "resource_pack_name": "FightingCraft Resource Pack",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "fg:warrior_style": {
+      "textures": "textures/items/diamond"
+    },
+    "fg:exit_stance": {
+      "textures": "textures/items/redstone_dust"
+    },
+    "fg:switch_target": {
+      "textures": "textures/items/compass_item"
+    },
+    "fg:warrior_weapon": {
+      "textures": "textures/items/iron_sword"
+    },
+    "fg:test_quick_slash": {
+      "textures": "textures/items/iron_sword"
+    },
+    "fg:test_guard": {
+      "textures": "textures/entity/shield"
+    },
+    "fg:test_arrow_shot": {
+      "textures": "textures/items/bow_standby"
+    },
+    "fg:test_rising_slash": {
+      "textures": "textures/items/trident"
+    },
+    "fg:test_dash_slash": {
+      "textures": "textures/items/diamond_sword"
+    }
+  }
+}

@@ -1,0 +1,184 @@
+TAP version 13
+# Subtest: approved Startup/Active/Recovery timings are registered
+ok 1 - approved Startup/Active/Recovery timings are registered
+  ---
+  duration_ms: 2.280439
+  type: 'test'
+  ...
+# Subtest: a timed skill starts in Startup and respects the boundary tick
+ok 2 - a timed skill starts in Startup and respects the boundary tick
+  ---
+  duration_ms: 0.288393
+  type: 'test'
+  ...
+# Subtest: an action proceeds through Active and Recovery and returns to Idle
+ok 3 - an action proceeds through Active and Recovery and returns to Idle
+  ---
+  duration_ms: 1.415179
+  type: 'test'
+  ...
+# Subtest: Avanço Cortante preserves four Active ticks and nine Recovery ticks
+ok 4 - Avanço Cortante preserves four Active ticks and nine Recovery ticks
+  ---
+  duration_ms: 0.147542
+  type: 'test'
+  ...
+# Subtest: a second action cannot replace or queue during Startup, Active, or Recovery
+ok 5 - a second action cannot replace or queue during Startup, Active, or Recovery
+  ---
+  duration_ms: 0.243607
+  type: 'test'
+  ...
+# Subtest: invalid skill names and invalid ticks do not start actions
+ok 6 - invalid skill names and invalid ticks do not start actions
+  ---
+  duration_ms: 0.225218
+  type: 'test'
+  ...
+# Subtest: registers all five Warrior Style test items
+ok 7 - registers all five Warrior Style test items
+  ---
+  duration_ms: 1.239223
+  type: 'test'
+  ...
+# Subtest: direct-activation items are distinct from the hold-to-test guard item
+ok 8 - direct-activation items are distinct from the hold-to-test guard item
+  ---
+  duration_ms: 0.175084
+  type: 'test'
+  ...
+# Subtest: guard input requires both sneak and held A2
+ok 9 - guard input requires both sneak and held A2
+  ---
+  duration_ms: 0.149424
+  type: 'test'
+  ...
+# Subtest: test damage references use the Wooden-tier starting value
+ok 10 - test damage references use the Wooden-tier starting value
+  ---
+  duration_ms: 0.088152
+  type: 'test'
+  ...
+# Subtest: horizontal direction is normalized and safe for zero vectors
+ok 11 - horizontal direction is normalized and safe for zero vectors
+  ---
+  duration_ms: 0.161002
+  type: 'test'
+  ...
+# Subtest: both special sweeps use a two-block reach and the rising sweep is capped at two blocks high
+ok 12 - both special sweeps use a two-block reach and the rising sweep is capped at two blocks high
+  ---
+  duration_ms: 0.104778
+  type: 'test'
+  ...
+# Subtest: 0.55 vertical impulse is an approximately two-block reference under the assumed motion model
+ok 13 - 0.55 vertical impulse is an approximately two-block reference under the assumed motion model
+  ---
+  duration_ms: 0.211618
+  type: 'test'
+  ...
+# Subtest: guard applies the provisional 50 percent reduction to any positive damage amount
+ok 14 - guard applies the provisional 50 percent reduction to any positive damage amount
+  ---
+  duration_ms: 0.128614
+  type: 'test'
+  ...
+# Subtest: guard damage calculation safely handles non-positive or invalid values
+ok 15 - guard damage calculation safely handles non-positive or invalid values
+  ---
+  duration_ms: 0.268814
+  type: 'test'
+  ...
+# Subtest: sequence window is six ticks
+ok 16 - sequence window is six ticks
+  ---
+  duration_ms: 0.980054
+  type: 'test'
+  ...
+# Subtest: recognizes every posture-only prefix
+ok 17 - recognizes every posture-only prefix
+  ---
+  duration_ms: 1.870003
+  type: 'test'
+  ...
+# Subtest: accepts six ticks between every sequential stage
+ok 18 - accepts six ticks between every sequential stage
+  ---
+  duration_ms: 0.134432
+  type: 'test'
+  ...
+# Subtest: rejects seven ticks between sequential stages
+ok 19 - rejects seven ticks between sequential stages
+  ---
+  duration_ms: 0.095844
+  type: 'test'
+  ...
+# Subtest: does not treat same-tick inputs as a sequence
+ok 20 - does not treat same-tick inputs as a sequence
+  ---
+  duration_ms: 0.148964
+  type: 'test'
+  ...
+# Subtest: selects the longest matching suffix
+ok 21 - selects the longest matching suffix
+  ---
+  duration_ms: 0.137366
+  type: 'test'
+  ...
+# Subtest: retains the maximum span needed by three-stage sequences
+ok 22 - retains the maximum span needed by three-stage sequences
+  ---
+  duration_ms: 0.21243
+  type: 'test'
+  ...
+# Subtest: sweep direction is normalized and has a safe fallback
+ok 23 - sweep direction is normalized and has a safe fallback
+  ---
+  duration_ms: 1.465984
+  type: 'test'
+  ...
+# Subtest: projects points into forward, lateral, and vertical sweep axes
+ok 24 - projects points into forward, lateral, and vertical sweep axes
+  ---
+  duration_ms: 0.959924
+  type: 'test'
+  ...
+# Subtest: vertical sweep includes elevated targets inside the approved reference volume
+ok 25 - vertical sweep includes elevated targets inside the approved reference volume
+  ---
+  duration_ms: 0.360953
+  type: 'test'
+  ...
+# Subtest: sweep excludes targets behind the attacker and outside its lateral width
+ok 26 - sweep excludes targets behind the attacker and outside its lateral width
+  ---
+  duration_ms: 0.215524
+  type: 'test'
+  ...
+# Subtest: sweep candidates are ordered from the nearest forward target
+ok 27 - sweep candidates are ordered from the nearest forward target
+  ---
+  duration_ms: 0.219831
+  type: 'test'
+  ...
+# Subtest: invalid sweep geometry and malformed locations safely return no targets
+ok 28 - invalid sweep geometry and malformed locations safely return no targets
+  ---
+  duration_ms: 0.297959
+  type: 'test'
+  ...
+# Subtest: two-block reach includes its boundary and excludes anything beyond it
+ok 29 - two-block reach includes its boundary and excludes anything beyond it
+  ---
+  duration_ms: 0.197347
+  type: 'test'
+  ...
+1..29
+# tests 29
+# suites 0
+# pass 29
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 246.592048
