@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "FightingCraft Resource Pack",
+    "description": "Resource Pack do FightingCraft — PoC 0.3.6.",
+    "uuid": "47986417-3b4c-4aa3-9a56-dea5f5248361",
+    "version": [
+      0,
+      3,
+      6
+    ],
+    "min_engine_version": [
+      1,
+      27,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "FightingCraft resource module",
+      "type": "resources",
+      "uuid": "47c4fc71-e036-4040-be69-b3476073c2c4",
+      "version": [
+        0,
+        3,
+        6
+      ]
+    }
+  ]
+}

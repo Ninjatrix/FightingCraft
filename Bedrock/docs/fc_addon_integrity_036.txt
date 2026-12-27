@@ -1,0 +1,6 @@
+Addon ZIP integrity: PASS.
+No errors detected in compressed data of /mnt/data/FightingCraft_WarriorStyle_SkillTests_0.3.6.mcaddon.
+Source ZIP integrity: PASS.
+No errors detected in compressed data of /mnt/data/FightingCraft_WarriorStyle_SkillTests_Source_v0.3.6.zip.
+Addon contains BP/RP manifests: 
+     1076  2026-12-20 13:34   FG_Addon_BP/manifest.json       545  2026-12-20 13:34   FG_Addon_RP/manifest.json 
