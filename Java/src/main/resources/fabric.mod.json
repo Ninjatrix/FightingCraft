@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "fightingcraft",
+  "version": "${version}",
+  "name": "FightingCraft",
+  "description": "A modular fighting-style combat system for Minecraft Java Edition.",
+  "authors": [
+    "Ninjatrix"
+  ],
+  "contact": {
+    "sources": "https://github.com/Ninjatrix/FightingCraft"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.ninjatrix.fightingcraft.FightingCraftMod"
+    ],
+    "client": [
+      "net.ninjatrix.fightingcraft.client.FightingCraftClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*",
+    "trinkets_updated": ">=4.3.2"
+  }
+}

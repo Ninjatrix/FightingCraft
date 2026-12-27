@@ -1,0 +1,7 @@
+{
+  "icon": "trinkets:container/slots/glove",
+  "order": -256,
+  "validator_predicates": [
+    "trinkets:default"
+  ]
+}
